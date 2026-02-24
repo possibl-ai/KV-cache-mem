@@ -1,0 +1,307 @@
+{
+  "timestamp": "2026-02-21T05:26:34.796407+00:00",
+  "api_url": "http://localhost:9090",
+  "suites_run": [
+    "latency"
+  ],
+  "suite_results": {
+    "latency": {
+      "suite": "latency",
+      "scope_id": "test-13c91f2d",
+      "num_requests": 5,
+      "memories_written": 3,
+      "stage_stats": {
+        "redis_load": {
+          "p50": 11.9,
+          "p95": 12.4,
+          "max": 12.5,
+          "mean": 11.8
+        },
+        "vertex_embed": {
+          "p50": 182.7,
+          "p95": 190.5,
+          "max": 190.9,
+          "mean": 163.7
+        },
+        "lod_allocate": {
+          "p50": 1.1,
+          "p95": 1.3,
+          "max": 1.4,
+          "mean": 1.1
+        },
+        "prefix_assemble": {
+          "p50": 12.0,
+          "p95": 12.5,
+          "max": 12.6,
+          "mean": 11.8
+        },
+        "vllm_generate": {
+          "p50": 52197.6,
+          "p95": 58524.3,
+          "max": 59509.9,
+          "mean": 50912.3
+        },
+        "audit_log": {
+          "p50": 0.2,
+          "p95": 0.3,
+          "max": 0.3,
+          "mean": 0.2
+        }
+      },
+      "total_elapsed": {
+        "p50": 52412.0,
+        "p95": 58731.6,
+        "max": 59720.0,
+        "mean": 51101.5
+      },
+      "raw_traces": [
+        {
+          "request_id": "fb37e9be15df",
+          "stage_timings_ms": {
+            "redis_load": 10.8,
+            "vertex_embed": 85.0,
+            "lod_allocate": 1.0,
+            "prefix_assemble": 11.5,
+            "vllm_generate": 36199.8,
+            "audit_log": 0.2
+          },
+          "accessible_scopes": [
+            {
+              "scope": "user",
+              "scope_id": "test-13c91f2d"
+            }
+          ],
+          "allocations": [
+            {
+              "node_id": "b51566914cec4e67b35892fd550d01c5",
+              "topic": "Project Aurora",
+              "positions": 49,
+              "seed_tokens": 49,
+              "distance": 0.314195,
+              "resolution_band": "R2"
+            },
+            {
+              "node_id": "3139967e376a4e108f59b3d214116da0",
+              "topic": "Incident Report INC-7742",
+              "positions": 65,
+              "seed_tokens": 65,
+              "distance": 0.704747,
+              "resolution_band": "R2"
+            },
+            {
+              "node_id": "99c179cd53294a76b96fad3d4d2066e0",
+              "topic": "Helios Analytics Vendor Agreement",
+              "positions": 41,
+              "seed_tokens": 41,
+              "distance": 0.614321,
+              "resolution_band": "R2"
+            }
+          ],
+          "memories_searched": 3,
+          "total_positions_used": 155,
+          "position_budget": 4096,
+          "prompt_tokens": 66,
+          "completion_tokens": 113,
+          "elapsed_ms": 36308.9
+        },
+        {
+          "request_id": "2068af4e8ab3",
+          "stage_timings_ms": {
+            "redis_load": 11.9,
+            "vertex_embed": 188.8,
+            "lod_allocate": 1.0,
+            "prefix_assemble": 12.0,
+            "vllm_generate": 52197.6,
+            "audit_log": 0.2
+          },
+          "accessible_scopes": [
+            {
+              "scope": "user",
+              "scope_id": "test-13c91f2d"
+            }
+          ],
+          "allocations": [
+            {
+              "node_id": "b51566914cec4e67b35892fd550d01c5",
+              "topic": "Project Aurora",
+              "positions": 49,
+              "seed_tokens": 49,
+              "distance": 0.314195,
+              "resolution_band": "R2"
+            },
+            {
+              "node_id": "3139967e376a4e108f59b3d214116da0",
+              "topic": "Incident Report INC-7742",
+              "positions": 65,
+              "seed_tokens": 65,
+              "distance": 0.704747,
+              "resolution_band": "R2"
+            },
+            {
+              "node_id": "99c179cd53294a76b96fad3d4d2066e0",
+              "topic": "Helios Analytics Vendor Agreement",
+              "positions": 41,
+              "seed_tokens": 41,
+              "distance": 0.614321,
+              "resolution_band": "R2"
+            }
+          ],
+          "memories_searched": 3,
+          "total_positions_used": 155,
+          "position_budget": 4096,
+          "prompt_tokens": 66,
+          "completion_tokens": 162,
+          "elapsed_ms": 52412.0
+        },
+        {
+          "request_id": "ec37e3be0fd5",
+          "stage_timings_ms": {
+            "redis_load": 11.7,
+            "vertex_embed": 190.9,
+            "lod_allocate": 1.1,
+            "prefix_assemble": 12.0,
+            "vllm_generate": 52072.2,
+            "audit_log": 0.3
+          },
+          "accessible_scopes": [
+            {
+              "scope": "user",
+              "scope_id": "test-13c91f2d"
+            }
+          ],
+          "allocations": [
+            {
+              "node_id": "b51566914cec4e67b35892fd550d01c5",
+              "topic": "Project Aurora",
+              "positions": 49,
+              "seed_tokens": 49,
+              "distance": 0.314195,
+              "resolution_band": "R2"
+            },
+            {
+              "node_id": "3139967e376a4e108f59b3d214116da0",
+              "topic": "Incident Report INC-7742",
+              "positions": 65,
+              "seed_tokens": 65,
+              "distance": 0.704747,
+              "resolution_band": "R2"
+            },
+            {
+              "node_id": "99c179cd53294a76b96fad3d4d2066e0",
+              "topic": "Helios Analytics Vendor Agreement",
+              "positions": 41,
+              "seed_tokens": 41,
+              "distance": 0.614321,
+              "resolution_band": "R2"
+            }
+          ],
+          "memories_searched": 3,
+          "total_positions_used": 155,
+          "position_budget": 4096,
+          "prompt_tokens": 66,
+          "completion_tokens": 161,
+          "elapsed_ms": 52288.7
+        },
+        {
+          "request_id": "8007a68ee63d",
+          "stage_timings_ms": {
+            "redis_load": 12.5,
+            "vertex_embed": 182.7,
+            "lod_allocate": 1.4,
+            "prefix_assemble": 12.6,
+            "vllm_generate": 59509.9,
+            "audit_log": 0.3
+          },
+          "accessible_scopes": [
+            {
+              "scope": "user",
+              "scope_id": "test-13c91f2d"
+            }
+          ],
+          "allocations": [
+            {
+              "node_id": "b51566914cec4e67b35892fd550d01c5",
+              "topic": "Project Aurora",
+              "positions": 49,
+              "seed_tokens": 49,
+              "distance": 0.314195,
+              "resolution_band": "R2"
+            },
+            {
+              "node_id": "3139967e376a4e108f59b3d214116da0",
+              "topic": "Incident Report INC-7742",
+              "positions": 65,
+              "seed_tokens": 65,
+              "distance": 0.704747,
+              "resolution_band": "R2"
+            },
+            {
+              "node_id": "99c179cd53294a76b96fad3d4d2066e0",
+              "topic": "Helios Analytics Vendor Agreement",
+              "positions": 41,
+              "seed_tokens": 41,
+              "distance": 0.614321,
+              "resolution_band": "R2"
+            }
+          ],
+          "memories_searched": 3,
+          "total_positions_used": 155,
+          "position_budget": 4096,
+          "prompt_tokens": 66,
+          "completion_tokens": 184,
+          "elapsed_ms": 59720.0
+        },
+        {
+          "request_id": "0d6e401ca547",
+          "stage_timings_ms": {
+            "redis_load": 12.1,
+            "vertex_embed": 170.9,
+            "lod_allocate": 1.1,
+            "prefix_assemble": 11.1,
+            "vllm_generate": 54582.0,
+            "audit_log": 0.2
+          },
+          "accessible_scopes": [
+            {
+              "scope": "user",
+              "scope_id": "test-13c91f2d"
+            }
+          ],
+          "allocations": [
+            {
+              "node_id": "b51566914cec4e67b35892fd550d01c5",
+              "topic": "Project Aurora",
+              "positions": 49,
+              "seed_tokens": 49,
+              "distance": 0.314195,
+              "resolution_band": "R2"
+            },
+            {
+              "node_id": "3139967e376a4e108f59b3d214116da0",
+              "topic": "Incident Report INC-7742",
+              "positions": 65,
+              "seed_tokens": 65,
+              "distance": 0.704747,
+              "resolution_band": "R2"
+            },
+            {
+              "node_id": "99c179cd53294a76b96fad3d4d2066e0",
+              "topic": "Helios Analytics Vendor Agreement",
+              "positions": 41,
+              "seed_tokens": 41,
+              "distance": 0.614321,
+              "resolution_band": "R2"
+            }
+          ],
+          "memories_searched": 3,
+          "total_positions_used": 155,
+          "position_budget": 4096,
+          "prompt_tokens": 66,
+          "completion_tokens": 169,
+          "elapsed_ms": 54778.0
+        }
+      ],
+      "elapsed_seconds": 374.23
+    }
+  }
+}

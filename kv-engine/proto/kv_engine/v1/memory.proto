@@ -1,0 +1,79 @@
+syntax = "proto3";
+
+package kv_engine.v1;
+
+option go_package = "github.com/possibl-ai/kv-engine/proto/kv_engine/v1";
+
+message ScopeContext {
+  bool platform = 1;
+  string org_id = 2;
+  string tenant_id = 3;
+  string user_id = 4;
+}
+
+message MemoryNode {
+  string memory_id = 1;
+  string scope = 2;       // "platform", "org", "tenant", "user"
+  string scope_id = 3;
+  string agent_id = 4;
+  string topic_id = 5;
+  string topic_label = 6;
+  string parent_topic_id = 7;
+  // Single information-prioritized seed: semicolon-separated chunks
+  // ordered by importance. Truncated at arbitrary positions for LOD.
+  string seed = 8;
+  int32 seed_tokens = 9;
+  repeated float embedding = 10;
+  repeated string source_breadcrumb_ids = 11;
+  string created_at = 12;
+  string updated_at = 13;
+}
+
+message WriteMemoryRequest {
+  string scope = 1;
+  string scope_id = 2;
+  string agent_id = 3;
+  string topic_id = 4;
+  string topic_label = 5;
+  string content = 6;
+  string existing_memory_id = 7;  // empty = new node
+  string parent_topic_id = 8;
+}
+
+message WriteMemoryResponse {
+  string memory_id = 1;
+  repeated float embedding = 2;
+  string seed = 3;
+  int32 seed_tokens = 4;
+}
+
+message ListMemoriesRequest {
+  string scope = 1;
+  string scope_id = 2;
+  string agent_id = 3;
+  int32 limit = 4;
+  int32 offset = 5;
+}
+
+message ListMemoriesResponse {
+  repeated MemoryNode memories = 1;
+  int32 total = 2;
+}
+
+message GetMemoryRequest {
+  string memory_id = 1;
+  string scope = 2;
+  string scope_id = 3;
+  string agent_id = 4;
+}
+
+message DeleteMemoryRequest {
+  string memory_id = 1;
+  string scope = 2;
+  string scope_id = 3;
+  string agent_id = 4;
+}
+
+message DeleteMemoryResponse {
+  bool deleted = 1;
+}

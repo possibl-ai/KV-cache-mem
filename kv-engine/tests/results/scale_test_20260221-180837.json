@@ -1,0 +1,13 @@
+{
+  "config": {
+    "passages": 100,
+    "queries": 0,
+    "scope_id": "scale-498602c1"
+  },
+  "write_stats": {
+    "count": 100,
+    "errors": 0,
+    "avg_time_s": 4.582235553264618
+  },
+  "query_results": []
+}

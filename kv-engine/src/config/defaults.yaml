@@ -1,0 +1,29 @@
+# KV-Engine Default LOD (Level-of-Detail) Configuration
+
+lod:
+  weights:
+    semantic: 0.20
+    goal: 0.35
+    task: 0.30
+    conversation: 0.15
+    causal: 0.10
+
+  momentum:
+    factor: 0.3
+    half_life_hours: 1.0
+    max_inactivity_hours: 168
+
+  allocation:
+    position_budget: 32000
+    max_positions_per_node: 500
+    decay_factor: 3.0
+    min_positions: 5
+
+  hot_buffer:
+    max_turns: 20
+
+  write:
+    target_latency_ms: 2000
+    topic_similarity_threshold: 0.7
+    merge_similarity_threshold: 0.9
+    cascade_chunk_count: 3

@@ -1,0 +1,214 @@
+{
+  "config": {
+    "passages": 20,
+    "queries": 10,
+    "scope_id": "scale-8683af66"
+  },
+  "write_stats": {
+    "count": 20,
+    "errors": 0,
+    "avg_time_s": 4.614339649677277
+  },
+  "query_results": [
+    {
+      "topic": "Normans",
+      "question": "When was the Battle of Hastings?",
+      "expected": "1066",
+      "response": "The Battle of Hastings was in 1066.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 2.70097017288208,
+      "memories_searched": 20,
+      "positions_used": 1008,
+      "prompt_tokens": 2256,
+      "stage_timings": {
+        "vertex_embed": 79.6,
+        "faiss_search": 163.8,
+        "lod_allocate": 3.3,
+        "prefix_assemble": 168.9,
+        "vllm_generate": 2070.7,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "When was the Latin version of the word Norman first recorded?",
+      "expected": "9th century",
+      "response": "The Latin version of the word \"Norman\" was first recorded in the 9th century as \"Nortmannus,\" \"Normannus,\" or \"Nordmannus.\"",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 3.2780990600585938,
+      "memories_searched": 20,
+      "positions_used": 1008,
+      "prompt_tokens": 2261,
+      "stage_timings": {
+        "vertex_embed": 83.3,
+        "faiss_search": 187.2,
+        "lod_allocate": 3.1,
+        "prefix_assemble": 182.4,
+        "vllm_generate": 2589.3,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "When were the Normans in Normandy?",
+      "expected": "10th and 11th centuries",
+      "response": "The Normans were in Normandy starting from the 10th century, following the settlement of Norse raiders under Rollo, who swore fealty to King Charles III of West Francia. The Duchy of Normandy was form",
+      "exact_match": false,
+      "word_overlap": 0.5,
+      "time_s": 2.8345417976379395,
+      "memories_searched": 20,
+      "positions_used": 1008,
+      "prompt_tokens": 2258,
+      "stage_timings": {
+        "vertex_embed": 85.7,
+        "faiss_search": 172.5,
+        "lod_allocate": 3.1,
+        "prefix_assemble": 180.0,
+        "vllm_generate": 2185.9,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "When did Robert Crispin go up against the Turks?",
+      "expected": "1060s",
+      "response": "Robert Crispin went up against the Turks in the 1060s.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 2.386730909347534,
+      "memories_searched": 20,
+      "positions_used": 1008,
+      "prompt_tokens": 2261,
+      "stage_timings": {
+        "vertex_embed": 141.0,
+        "faiss_search": 183.2,
+        "lod_allocate": 3.0,
+        "prefix_assemble": 184.0,
+        "vllm_generate": 1626.3,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "Who was the Normans' main enemy in Italy, the Byzantine Empire and Armenia?",
+      "expected": "Seljuk Turks",
+      "response": "The Normans' main enemies in Italy, the Byzantine Empire, and Armenia were the Pechenegs, Bulgars, and Seljuk Turks.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 2.5450360774993896,
+      "memories_searched": 20,
+      "positions_used": 1008,
+      "prompt_tokens": 2267,
+      "stage_timings": {
+        "vertex_embed": 86.9,
+        "faiss_search": 177.2,
+        "lod_allocate": 3.0,
+        "prefix_assemble": 187.5,
+        "vllm_generate": 1881.7,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "What was one of the Norman's major exports?",
+      "expected": "fighting horsemen",
+      "response": "One of the Normans' major exports was fighting horsemen.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 2.1700921058654785,
+      "memories_searched": 20,
+      "positions_used": 1008,
+      "prompt_tokens": 2259,
+      "stage_timings": {
+        "vertex_embed": 132.3,
+        "faiss_search": 188.2,
+        "lod_allocate": 2.9,
+        "prefix_assemble": 183.8,
+        "vllm_generate": 1455.7,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "When was the Duchy of Normandy founded?",
+      "expected": "911",
+      "response": "The Duchy of Normandy was founded in 911 by treaty with King Charles III and Rollo.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 1.736833095550537,
+      "memories_searched": 20,
+      "positions_used": 1008,
+      "prompt_tokens": 2259,
+      "stage_timings": {
+        "vertex_embed": 79.4,
+        "faiss_search": 187.8,
+        "lod_allocate": 3.0,
+        "prefix_assemble": 191.6,
+        "vllm_generate": 1033.8,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "What is the original meaning of the word Norman?",
+      "expected": "Viking",
+      "response": "The original meaning of the word \"Norman\" is derived from the Norse, meaning \"Norseman\" or \"Viking.\" It refers to the people who settled in Normandy, France, and were originally of Viking origin.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 2.6336169242858887,
+      "memories_searched": 20,
+      "positions_used": 1008,
+      "prompt_tokens": 2259,
+      "stage_timings": {
+        "vertex_embed": 128.9,
+        "faiss_search": 194.0,
+        "lod_allocate": 3.2,
+        "prefix_assemble": 199.8,
+        "vllm_generate": 1899.3,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "To where did Ethelred flee?",
+      "expected": "Normandy",
+      "response": "Ethelred fled to Normandy in 1013 after being forced from his kingdom by Sweyn Forkbeard.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 1.7990410327911377,
+      "memories_searched": 20,
+      "positions_used": 1008,
+      "prompt_tokens": 2257,
+      "stage_timings": {
+        "vertex_embed": 81.1,
+        "faiss_search": 182.0,
+        "lod_allocate": 3.0,
+        "prefix_assemble": 181.6,
+        "vllm_generate": 1141.3,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "What religion were the Normans",
+      "expected": "Catholic",
+      "response": "The Normans were predominantly Christian, specifically practicing Catholicism. They adopted the Catholic faith after converting from their Norse pagan roots, and this religion played a significant rol",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 2.3244831562042236,
+      "memories_searched": 20,
+      "positions_used": 1008,
+      "prompt_tokens": 2255,
+      "stage_timings": {
+        "vertex_embed": 128.5,
+        "faiss_search": 181.1,
+        "lod_allocate": 3.0,
+        "prefix_assemble": 198.4,
+        "vllm_generate": 1607.1,
+        "audit_log": 0.2
+      }
+    }
+  ]
+}

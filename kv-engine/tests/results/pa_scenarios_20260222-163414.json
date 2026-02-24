@@ -1,0 +1,241 @@
+{
+  "config": {
+    "relevance_threshold": 0.7,
+    "decay_factor": 2.5,
+    "max_positions_per_node": 500,
+    "recency_boost_1h": 0.85,
+    "recency_boost_24h": 0.93,
+    "weights": {
+      "query": 0.45,
+      "goal": 0.2,
+      "task": 0.15,
+      "conversation": 0.2
+    },
+    "momentum_factor": 0.15
+  },
+  "results": [
+    {
+      "name": "1. Morning Briefing",
+      "score": 0.8,
+      "found": [
+        "standup",
+        "board deck",
+        "permission slip",
+        "raj"
+      ],
+      "missed": [
+        "diana"
+      ],
+      "elapsed_ms": 8114.7,
+      "memories": 27,
+      "positions": 1256
+    },
+    {
+      "name": "2. Meeting Prep",
+      "score": 0.8,
+      "found": [
+        "headcount",
+        "churn",
+        "datamesh",
+        "q1"
+      ],
+      "missed": [
+        "raj"
+      ],
+      "elapsed_ms": 7721.0,
+      "memories": 27,
+      "positions": 1256
+    },
+    {
+      "name": "3. Priority Reasoning",
+      "score": 0.6666666666666666,
+      "found": [
+        "permission slip",
+        "standup"
+      ],
+      "missed": [
+        "raj"
+      ],
+      "elapsed_ms": 2450.6,
+      "memories": 28,
+      "positions": 1326
+    },
+    {
+      "name": "4. Proactive Surfacing",
+      "score": 1.0,
+      "found": [
+        "luca",
+        "dentist",
+        "james",
+        "birthday",
+        "march"
+      ],
+      "missed": [],
+      "elapsed_ms": 7023.6,
+      "memories": 27,
+      "positions": 1255
+    },
+    {
+      "name": "5. Status Overview",
+      "score": 1.0,
+      "found": [
+        "board deck",
+        "datamesh",
+        "headcount",
+        "raj",
+        "permission"
+      ],
+      "missed": [],
+      "elapsed_ms": 11588.8,
+      "memories": 27,
+      "positions": 1256
+    },
+    {
+      "name": "6. Multi-Turn (Turn 1)",
+      "score": 0.6,
+      "found": [
+        "consent",
+        "sdk",
+        "hotfix"
+      ],
+      "missed": [
+        "12%",
+        "3.2.1"
+      ],
+      "elapsed_ms": 1351.3,
+      "memories": 28,
+      "positions": 1326
+    },
+    {
+      "name": "7. Draft Slack Message",
+      "score": 1.0,
+      "found": [
+        "churn",
+        "slide",
+        "tonight",
+        "4.2"
+      ],
+      "missed": [],
+      "elapsed_ms": 2329.4,
+      "memories": 27,
+      "positions": 1256
+    },
+    {
+      "name": "8. Decision Support",
+      "score": 0.8,
+      "found": [
+        "10%",
+        "15%",
+        "lock-in",
+        "3x"
+      ],
+      "missed": [
+        "alternatives"
+      ],
+      "elapsed_ms": 7023.4,
+      "memories": 28,
+      "positions": 1326
+    },
+    {
+      "name": "9. Board Deck Status",
+      "score": 1.0,
+      "found": [
+        "18 slides",
+        "draft",
+        "diana",
+        "marcus",
+        "churn"
+      ],
+      "missed": [],
+      "elapsed_ms": 4450.6,
+      "memories": 28,
+      "positions": 1326
+    },
+    {
+      "name": "10. Vendor Comparison",
+      "score": 1.0,
+      "found": [
+        "segment",
+        "vendor evaluation",
+        "raj",
+        "reliability",
+        "pricing"
+      ],
+      "missed": [],
+      "elapsed_ms": 5869.3,
+      "memories": 27,
+      "positions": 1272
+    },
+    {
+      "name": "11. Draft Email",
+      "score": 0.5,
+      "found": [
+        "3.2.2",
+        "ship"
+      ],
+      "missed": [
+        "consent",
+        "approve"
+      ],
+      "elapsed_ms": 3174.8,
+      "memories": 27,
+      "positions": 1256
+    },
+    {
+      "name": "12. Meeting Link Lookup",
+      "score": 1.0,
+      "found": [
+        "meet.google.com",
+        "11"
+      ],
+      "missed": [],
+      "elapsed_ms": 1445.2,
+      "memories": 28,
+      "positions": 1326
+    },
+    {
+      "name": "13. Cross-Reference Sprint",
+      "score": 0.6,
+      "found": [
+        "payments",
+        "ios",
+        "onboarding"
+      ],
+      "missed": [
+        "ci pipeline",
+        "tech debt"
+      ],
+      "elapsed_ms": 6970.2,
+      "memories": 28,
+      "positions": 1326
+    },
+    {
+      "name": "14. End of Day Summary",
+      "score": 1.0,
+      "found": [
+        "board deck",
+        "churn",
+        "8:30",
+        "datamesh",
+        "mia"
+      ],
+      "missed": [],
+      "elapsed_ms": 5962.8,
+      "memories": 27,
+      "positions": 1256
+    },
+    {
+      "name": "6b. Multi-Turn (Turn 2)",
+      "score": 1.0,
+      "found": [
+        "standup",
+        "raj",
+        "approve",
+        "9"
+      ],
+      "missed": [],
+      "elapsed_ms": 2276.7
+    }
+  ],
+  "avg_score": 0.851111111111111
+}

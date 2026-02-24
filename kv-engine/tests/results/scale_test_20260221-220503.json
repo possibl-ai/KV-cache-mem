@@ -1,0 +1,614 @@
+{
+  "config": {
+    "passages": 100,
+    "queries": 30,
+    "scope_id": "scale-66ee71ad"
+  },
+  "write_stats": {
+    "count": 100,
+    "errors": 0,
+    "avg_time_s": 0.5286144685745239
+  },
+  "query_results": [
+    {
+      "topic": "Normans",
+      "question": "What was the name of Bohemond's nephew?",
+      "expected": "Tancred",
+      "response": "The name of Bohemond's nephew mentioned in the context is Tancred.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 1.5337529182434082,
+      "memories_searched": 100,
+      "positions_used": 1067,
+      "prompt_tokens": 1691,
+      "stage_timings": {
+        "vertex_embed": 80.7,
+        "faiss_search": 120.3,
+        "lod_allocate": 46.4,
+        "prefix_assemble": 53.4,
+        "vllm_generate": 991.2,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "What was the Norman religion?",
+      "expected": "Catholicism",
+      "response": "The Norman religion was Christianity, specifically Catholic orthodoxy. The Normans adopted Christianity and became exponents of the Catholic orthodoxy, assimilating into the Christian faith. This conv",
+      "exact_match": false,
+      "word_overlap": 0.0,
+      "time_s": 2.9860281944274902,
+      "memories_searched": 100,
+      "positions_used": 2916,
+      "prompt_tokens": 4295,
+      "stage_timings": {
+        "vertex_embed": 97.9,
+        "faiss_search": 100.1,
+        "lod_allocate": 46.5,
+        "prefix_assemble": 140.3,
+        "vllm_generate": 2389.2,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "Complexity theory classifies problems based on what primary attribute?",
+      "expected": "difficulty",
+      "response": "Complexity theory classifies problems based on their **inherent difficulty**, which is typically measured by the **resources** (such as time and space) required to solve them. Specifically",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 3.5196540355682373,
+      "memories_searched": 100,
+      "positions_used": 4236,
+      "prompt_tokens": 5565,
+      "stage_timings": {
+        "vertex_embed": 79.5,
+        "faiss_search": 88.1,
+        "lod_allocate": 38.3,
+        "prefix_assemble": 194.3,
+        "vllm_generate": 2904.6,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "It is generally assumed that a Turing machine can solve anything capable of also being solved using what?",
+      "expected": "an algorithm",
+      "response": "It is generally assumed that a Turing machine can solve anything capable of also being solved using any other model of computation known to us today, such as a RAM machine, Conway's Game",
+      "exact_match": false,
+      "word_overlap": 0.5,
+      "time_s": 3.421273708343506,
+      "memories_searched": 100,
+      "positions_used": 3985,
+      "prompt_tokens": 5227,
+      "stage_timings": {
+        "vertex_embed": 127.3,
+        "faiss_search": 93.0,
+        "lod_allocate": 35.5,
+        "prefix_assemble": 176.9,
+        "vllm_generate": 2773.7,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "How many outputs are expected for each input in a function problem?",
+      "expected": "a single output",
+      "response": "In a function problem, a single output is expected for every input. This is in contrast to a decision problem, where the output is typically a simple yes or no. For example",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 2.0550107955932617,
+      "memories_searched": 100,
+      "positions_used": 1453,
+      "prompt_tokens": 1924,
+      "stage_timings": {
+        "vertex_embed": 83.6,
+        "faiss_search": 108.0,
+        "lod_allocate": 34.9,
+        "prefix_assemble": 65.7,
+        "vllm_generate": 1496.2,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "How many customaries does Norman customary law have?",
+      "expected": "two",
+      "response": "Norman customary law has two customaries. These are the Tr\u00e8s ancien coutumier (Very ancient customary), authored between 1200 and 124",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 2.7023050785064697,
+      "memories_searched": 100,
+      "positions_used": 2461,
+      "prompt_tokens": 3632,
+      "stage_timings": {
+        "vertex_embed": 76.5,
+        "faiss_search": 96.8,
+        "lod_allocate": 43.5,
+        "prefix_assemble": 108.9,
+        "vllm_generate": 2158.3,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "Who made Ralph earl?",
+      "expected": "Edward the Confessor",
+      "response": "Edward the Confessor made Ralph the Timid earl of Hereford.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 0.9892101287841797,
+      "memories_searched": 100,
+      "positions_used": 141,
+      "prompt_tokens": 258,
+      "stage_timings": {
+        "vertex_embed": 125.8,
+        "faiss_search": 102.7,
+        "lod_allocate": 38.1,
+        "prefix_assemble": 7.7,
+        "vllm_generate": 490.2,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "What culture did the Normans combine with in Ireland?",
+      "expected": "Irish",
+      "response": "The Normans combined with Irish culture in Ireland. Initially, the Normans maintained a distinct culture and ethnicity, but over time, they became subsumed into Irish culture to the",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 3.066927194595337,
+      "memories_searched": 100,
+      "positions_used": 3065,
+      "prompt_tokens": 4537,
+      "stage_timings": {
+        "vertex_embed": 78.6,
+        "faiss_search": 89.1,
+        "lod_allocate": 40.2,
+        "prefix_assemble": 140.6,
+        "vllm_generate": 2462.3,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What is an example of a problem to which effective algorithms have provided a solution in spite of the intractability associated with the breadth of sizes?",
+      "expected": "NP-complete knapsack problem",
+      "response": "An example of a problem to which effective algorithms have provided a solution in spite of the intractability associated with the breadth of sizes is the decision problem in Presburger arithmetic. Thi",
+      "exact_match": false,
+      "word_overlap": 0.33,
+      "time_s": 3.413544178009033,
+      "memories_searched": 100,
+      "positions_used": 3959,
+      "prompt_tokens": 5230,
+      "stage_timings": {
+        "vertex_embed": 85.6,
+        "faiss_search": 94.7,
+        "lod_allocate": 37.9,
+        "prefix_assemble": 190.2,
+        "vllm_generate": 2786.6,
+        "audit_log": 0.8
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "When did Herve serve as a Byzantine general?",
+      "expected": "1050s",
+      "response": "Herve served as a Byzantine general in the 1050s.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 1.2479100227355957,
+      "memories_searched": 100,
+      "positions_used": 563,
+      "prompt_tokens": 943,
+      "stage_timings": {
+        "vertex_embed": 118.6,
+        "faiss_search": 96.7,
+        "lod_allocate": 38.0,
+        "prefix_assemble": 26.2,
+        "vllm_generate": 755.7,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "Who was the Normans' main enemy in Italy, the Byzantine Empire and Armenia?",
+      "expected": "Seljuk Turks",
+      "response": "The Normans' main enemy in Italy, alongside the Byzantine Empire and Armenia, was the **Seljuk Turks**. The Normans fought against the Seljuk Turks",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 3.1676220893859863,
+      "memories_searched": 100,
+      "positions_used": 3240,
+      "prompt_tokens": 4739,
+      "stage_timings": {
+        "vertex_embed": 82.0,
+        "faiss_search": 101.1,
+        "lod_allocate": 39.7,
+        "prefix_assemble": 151.4,
+        "vllm_generate": 2579.4,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "When was Scotland invaded by William?",
+      "expected": "1072",
+      "response": "William invaded Scotland in 1072.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 0.9815402030944824,
+      "memories_searched": 100,
+      "positions_used": 402,
+      "prompt_tokens": 590,
+      "stage_timings": {
+        "vertex_embed": 78.1,
+        "faiss_search": 122.6,
+        "lod_allocate": 52.7,
+        "prefix_assemble": 24.5,
+        "vllm_generate": 491.0,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What is the term for the set of all connected graphs related to this decision problem?",
+      "expected": "formal language",
+      "response": "The term for the set of all connected graphs related to the decision problem of determining whether a given graph is connected is \"the formal language associated with this decision problem.\" Specifica",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 3.1666371822357178,
+      "memories_searched": 100,
+      "positions_used": 3554,
+      "prompt_tokens": 4656,
+      "stage_timings": {
+        "vertex_embed": 124.9,
+        "faiss_search": 112.7,
+        "lod_allocate": 46.9,
+        "prefix_assemble": 188.4,
+        "vllm_generate": 2481.8,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What is one variable on which the running time may be contingent?",
+      "expected": "the instance",
+      "response": "One variable on which the running time may be contingent is the size of the input in bits. The context states: \"This is usually taken to be the size of the input in",
+      "exact_match": false,
+      "word_overlap": 0.5,
+      "time_s": 2.8699357509613037,
+      "memories_searched": 100,
+      "positions_used": 3072,
+      "prompt_tokens": 3989,
+      "stage_timings": {
+        "vertex_embed": 80.0,
+        "faiss_search": 91.7,
+        "lod_allocate": 35.2,
+        "prefix_assemble": 139.7,
+        "vllm_generate": 2288.9,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "What part of France were the Normans located?",
+      "expected": "north",
+      "response": "The Normans were located in the northern part of present-day Upper Normandy down to the river Seine, and the Duchy of Normandy was situated in the former Frankish",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 3.001214027404785,
+      "memories_searched": 100,
+      "positions_used": 2953,
+      "prompt_tokens": 4373,
+      "stage_timings": {
+        "vertex_embed": 105.3,
+        "faiss_search": 87.0,
+        "lod_allocate": 36.4,
+        "prefix_assemble": 120.8,
+        "vllm_generate": 2437.7,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "A complexity resource can also be described as what other type of resource?",
+      "expected": "computational resource",
+      "response": "A complexity resource can also be described as a **computational resource**. In computational complexity theory, resources such as time and space are considered computational resources because they qu",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 3.142958164215088,
+      "memories_searched": 100,
+      "positions_used": 3690,
+      "prompt_tokens": 4846,
+      "stage_timings": {
+        "vertex_embed": 78.8,
+        "faiss_search": 84.8,
+        "lod_allocate": 35.4,
+        "prefix_assemble": 171.8,
+        "vllm_generate": 2553.3,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "Where was Ralph earl of?",
+      "expected": "Hereford",
+      "response": "Ralph was the Earl of Hereford.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 0.7855730056762695,
+      "memories_searched": 100,
+      "positions_used": 233,
+      "prompt_tokens": 388,
+      "stage_timings": {
+        "vertex_embed": 78.8,
+        "faiss_search": 86.4,
+        "lod_allocate": 35.1,
+        "prefix_assemble": 10.9,
+        "vllm_generate": 364.3,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "An algorithm for X which reduces to C would us to do what?",
+      "expected": "solve any problem in C",
+      "response": "An algorithm for X which reduces to C would allow us to solve problem X by using an algorithm for problem C. This is because a reduction from X to C means that if we",
+      "exact_match": false,
+      "word_overlap": 0.8,
+      "time_s": 3.378335952758789,
+      "memories_searched": 100,
+      "positions_used": 4008,
+      "prompt_tokens": 5283,
+      "stage_timings": {
+        "vertex_embed": 83.0,
+        "faiss_search": 85.7,
+        "lod_allocate": 36.3,
+        "prefix_assemble": 180.4,
+        "vllm_generate": 2778.7,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What are three examples of complexity classes associated with definitions established by probabilistic Turing machines?",
+      "expected": "BPP, ZPP and RP",
+      "response": "Three examples of complexity classes associated with definitions established by probabilistic Turing machines are:\n\n1. **BPP (Bounded-error Probability Polynomial time)**: This complexity class includ",
+      "exact_match": false,
+      "word_overlap": 0.0,
+      "time_s": 3.3835692405700684,
+      "memories_searched": 100,
+      "positions_used": 4096,
+      "prompt_tokens": 5371,
+      "stage_timings": {
+        "vertex_embed": 82.0,
+        "faiss_search": 85.3,
+        "lod_allocate": 35.4,
+        "prefix_assemble": 169.5,
+        "vllm_generate": 2799.5,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What equates to a squared integer according to polynomial time reduction?",
+      "expected": "multiplying two integers",
+      "response": "According to the context provided, the problem of squaring an integer can be reduced to the problem of multiplying two integers. This means that an algorithm for multiplying two integers can be used",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 3.2460029125213623,
+      "memories_searched": 100,
+      "positions_used": 3910,
+      "prompt_tokens": 5179,
+      "stage_timings": {
+        "vertex_embed": 79.4,
+        "faiss_search": 86.0,
+        "lod_allocate": 33.6,
+        "prefix_assemble": 168.4,
+        "vllm_generate": 2659.0,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "The time required to output an answer on a deterministic Turing machine is expressed as what?",
+      "expected": "state transitions",
+      "response": "The time required to output an answer on a deterministic Turing machine is expressed as the total number of state transitions, or steps, the machine makes before it halts and outputs the answer",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 3.250124931335449,
+      "memories_searched": 100,
+      "positions_used": 3840,
+      "prompt_tokens": 5014,
+      "stage_timings": {
+        "vertex_embed": 82.7,
+        "faiss_search": 91.4,
+        "lod_allocate": 37.8,
+        "prefix_assemble": 158.0,
+        "vllm_generate": 2665.5,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What kind of problems are one of the main topics studied in computational complexity theory?",
+      "expected": "Decision problems",
+      "response": "One of the main topics studied in computational complexity theory is **decision problems**. A decision problem is a type of computational problem whose answer is either yes or no, or alternately",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 3.3865480422973633,
+      "memories_searched": 100,
+      "positions_used": 4190,
+      "prompt_tokens": 5497,
+      "stage_timings": {
+        "vertex_embed": 81.2,
+        "faiss_search": 88.6,
+        "lod_allocate": 36.3,
+        "prefix_assemble": 163.9,
+        "vllm_generate": 2802.1,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "When did the Siege of Antioch take place?",
+      "expected": "1097",
+      "response": "The Siege of Antioch took place in 1097.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 1.018070936203003,
+      "memories_searched": 100,
+      "positions_used": 266,
+      "prompt_tokens": 470,
+      "stage_timings": {
+        "vertex_embed": 77.4,
+        "faiss_search": 88.6,
+        "lod_allocate": 40.6,
+        "prefix_assemble": 15.5,
+        "vllm_generate": 509.9,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Southern_California",
+      "question": "What was the name given to the regions in which the pro - slavery southerners lived?",
+      "expected": "Cow Counties",
+      "response": "The regions in which the pro-slavery southerners lived were referred to as \"Alta California.\" This term was used during the time when California was under Mexican rule and later",
+      "exact_match": false,
+      "word_overlap": 0.0,
+      "time_s": 1.383254051208496,
+      "memories_searched": 100,
+      "positions_used": 223,
+      "prompt_tokens": 389,
+      "stage_timings": {
+        "vertex_embed": 80.5,
+        "faiss_search": 87.2,
+        "lod_allocate": 39.1,
+        "prefix_assemble": 11.0,
+        "vllm_generate": 951.0,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What is the expression used to denote a worst case complexity as expressed by time taken?",
+      "expected": "O(n2)",
+      "response": "The expression used to denote a worst case complexity as expressed by time taken is $ T(n) $, which is defined as the maximum time taken over all inputs of size $ n",
+      "exact_match": false,
+      "word_overlap": 0.0,
+      "time_s": 3.062760353088379,
+      "memories_searched": 100,
+      "positions_used": 3625,
+      "prompt_tokens": 4731,
+      "stage_timings": {
+        "vertex_embed": 81.0,
+        "faiss_search": 87.4,
+        "lod_allocate": 33.7,
+        "prefix_assemble": 155.9,
+        "vllm_generate": 2490.7,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Southern_California",
+      "question": "Other than land laws, what else were the Californios dissatisfied with?",
+      "expected": "inequitable taxes",
+      "response": "Other than land laws, the Californios were also dissatisfied with **inequitable taxes**. This dissatisfaction contributed to their attempts in the 1850s to achieve",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 1.6095221042633057,
+      "memories_searched": 100,
+      "positions_used": 550,
+      "prompt_tokens": 860,
+      "stage_timings": {
+        "vertex_embed": 127.1,
+        "faiss_search": 96.0,
+        "lod_allocate": 40.1,
+        "prefix_assemble": 23.0,
+        "vllm_generate": 1107.5,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What is commonly believed to be the value relationship between P and co-NP",
+      "expected": "not equal",
+      "response": "It is commonly believed that P is not equal to co-NP. However, it has not yet been proven. It has been shown that if these two complexity classes are not equal",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 3.3492720127105713,
+      "memories_searched": 100,
+      "positions_used": 3976,
+      "prompt_tokens": 5246,
+      "stage_timings": {
+        "vertex_embed": 134.3,
+        "faiss_search": 85.3,
+        "lod_allocate": 34.1,
+        "prefix_assemble": 182.2,
+        "vllm_generate": 2691.8,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "In what year was Hatmanis and Stearn's seminal work in computational complexity received? ",
+      "expected": "1965",
+      "response": "The seminal paper \"On the Computational Complexity of Algorithms\" by Juris Hartmanis and Richard Stearns was received in 1965. This work laid out the",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 2.4995429515838623,
+      "memories_searched": 100,
+      "positions_used": 2436,
+      "prompt_tokens": 3253,
+      "stage_timings": {
+        "vertex_embed": 81.4,
+        "faiss_search": 83.3,
+        "lod_allocate": 35.1,
+        "prefix_assemble": 110.3,
+        "vllm_generate": 1970.4,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "When were the Normans in Normandy?",
+      "expected": "10th and 11th centuries",
+      "response": "The Normans were in Normandy from the 10th century onwards. The Duchy of Normandy was established in 911 through the Treaty of Saint-Cl",
+      "exact_match": false,
+      "word_overlap": 0.5,
+      "time_s": 2.976850986480713,
+      "memories_searched": 100,
+      "positions_used": 3025,
+      "prompt_tokens": 4466,
+      "stage_timings": {
+        "vertex_embed": 82.4,
+        "faiss_search": 88.3,
+        "lod_allocate": 34.8,
+        "prefix_assemble": 136.1,
+        "vllm_generate": 2409.1,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What is the name for a problem that meets Ladner's assertion?",
+      "expected": "NP-intermediate problems",
+      "response": "The name for a problem that meets Ladner's assertion is an **NP-intermediate problem**. Ladner showed that if P \u2260 NP, then there exist problems in NP that",
+      "exact_match": false,
+      "word_overlap": 1.0,
+      "time_s": 3.386132001876831,
+      "memories_searched": 100,
+      "positions_used": 4103,
+      "prompt_tokens": 5393,
+      "stage_timings": {
+        "vertex_embed": 127.7,
+        "faiss_search": 81.9,
+        "lod_allocate": 34.0,
+        "prefix_assemble": 172.0,
+        "vllm_generate": 2753.0,
+        "audit_log": 0.2
+      }
+    }
+  ]
+}

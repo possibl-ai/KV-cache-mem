@@ -1,0 +1,116 @@
+syntax = "proto3";
+
+package kv_engine.v1;
+
+option go_package = "github.com/possibl-ai/kv-engine/proto/kv_engine/v1";
+
+import "kv_engine/v1/memory.proto";
+import "kv_engine/v1/lod.proto";
+
+// KV-Engine: memory, context, and inference service.
+// Owns the memory field, LOD allocation, and model inference.
+// RCRT handles orchestration, tool execution, and agent resolution.
+service KVEngine {
+  // Primary read path: assemble context from memory field and generate response.
+  // Response may contain tool_calls — RCRT handles execution and calls back.
+  rpc Generate(GenerateRequest) returns (GenerateResponse);
+
+  // Write a memory node (new or update existing).
+  rpc WriteMemory(WriteMemoryRequest) returns (WriteMemoryResponse);
+
+  // Get embeddings from the canonical model.
+  rpc Embed(EmbedRequest) returns (EmbedResponse);
+
+  // Compute LOD allocation without generating (for debugging/trace).
+  rpc ComputeLOD(ComputeLODRequest) returns (ComputeLODResponse);
+
+  // List memory nodes for a scope + agent.
+  rpc ListMemories(ListMemoriesRequest) returns (ListMemoriesResponse);
+
+  // Get a single memory node.
+  rpc GetMemory(GetMemoryRequest) returns (MemoryNode);
+
+  // Delete a memory node.
+  rpc DeleteMemory(DeleteMemoryRequest) returns (DeleteMemoryResponse);
+
+  // Get agent player position (cross-agent coordination signal).
+  rpc GetAgentPosition(GetAgentPositionRequest) returns (GetAgentPositionResponse);
+
+  // Health checks.
+  rpc HealthCheck(HealthCheckRequest) returns (HealthCheckResponse);
+}
+
+message GenerateRequest {
+  ScopeContext scope = 1;
+  string agent_id = 2;
+  string query = 3;
+  repeated ConversationTurn conversation_turns = 4;
+  AgentConfig agent_config = 5;
+  // Goal and task topic IDs — KV-Engine resolves embeddings internally.
+  repeated string goal_topic_ids = 6;
+  repeated string task_topic_ids = 7;
+  string model_tier = 8;  // "fast", "balanced", "powerful" (Phase 1: ignored, single model)
+  int32 max_tokens = 9;
+  float temperature = 10;
+}
+
+message GenerateResponse {
+  string text = 1;
+  repeated ToolCall tool_calls = 2;
+  string model_used = 3;
+  int32 tokens_processed = 4;
+  int32 cache_positions_used = 5;
+  LODTrace trace = 6;
+}
+
+message ConversationTurn {
+  string role = 1;     // "user", "assistant", "tool"
+  string content = 2;  // may be empty if tool_calls present
+  repeated ToolCall tool_calls = 3;
+  string tool_name = 4;  // for role="tool"
+}
+
+message ToolCall {
+  string name = 1;
+  string arguments = 2;  // JSON string
+}
+
+message AgentConfig {
+  string personality_seed = 1;
+  string tool_definitions_json = 2;  // JSON array of tool defs
+  LODConfig lod_config = 3;
+}
+
+message EmbedRequest {
+  repeated string texts = 1;
+}
+
+message EmbedResponse {
+  repeated Embedding embeddings = 1;
+}
+
+message Embedding {
+  repeated float values = 1;
+}
+
+message GetAgentPositionRequest {
+  ScopeContext scope = 1;
+  string agent_id = 2;
+  string user_id = 3;
+}
+
+message GetAgentPositionResponse {
+  repeated float position = 1;
+  string last_updated = 2;
+  float momentum_factor = 3;
+}
+
+message HealthCheckRequest {
+  bool deep = 1;
+}
+
+message HealthCheckResponse {
+  string status = 1;  // "healthy", "degraded", "unhealthy"
+  map<string, string> checks = 2;
+  string timestamp = 3;
+}

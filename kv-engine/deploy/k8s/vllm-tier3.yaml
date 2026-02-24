@@ -1,0 +1,94 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: vllm-tier3
+  namespace: kv-engine
+  labels:
+    app: vllm-tier3
+    model-tier: powerful
+spec:
+  replicas: 0
+  selector:
+    matchLabels:
+      app: vllm-tier3
+  template:
+    metadata:
+      labels:
+        app: vllm-tier3
+        model-tier: powerful
+    spec:
+      nodeSelector:
+        pool: tier3-gpu
+      tolerations:
+        - key: "nvidia.com/gpu"
+          operator: "Exists"
+          effect: "NoSchedule"
+      containers:
+        - name: vllm
+          image: vllm/vllm-openai:latest
+          args:
+            - "--model"
+            - "Qwen/Qwen3-235B-A22B-AWQ"
+            - "--quantization"
+            - "awq"
+            - "--enable-prefix-caching"
+            - "--max-model-len"
+            - "32768"
+            - "--gpu-memory-utilization"
+            - "0.92"
+            - "--tensor-parallel-size"
+            - "1"
+            - "--port"
+            - "8000"
+            - "--trust-remote-code"
+          ports:
+            - containerPort: 8000
+              name: http
+          env:
+            - name: HUGGING_FACE_HUB_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: hf-token
+                  key: token
+          resources:
+            requests:
+              cpu: "8"
+              memory: "64Gi"
+              nvidia.com/gpu: "1"
+            limits:
+              cpu: "12"
+              memory: "80Gi"
+              nvidia.com/gpu: "1"
+          volumeMounts:
+            - name: model-cache
+              mountPath: /root/.cache/huggingface
+            - name: local-ssd
+              mountPath: /kv-cache
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 180
+            periodSeconds: 15
+      volumes:
+        - name: model-cache
+          emptyDir:
+            sizeLimit: 100Gi
+        - name: local-ssd
+          hostPath:
+            path: /mnt/disks/ssd0
+            type: DirectoryOrCreate
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: vllm-tier3
+  namespace: kv-engine
+spec:
+  selector:
+    app: vllm-tier3
+  ports:
+    - name: http
+      port: 8000
+      targetPort: 8000
+  type: ClusterIP

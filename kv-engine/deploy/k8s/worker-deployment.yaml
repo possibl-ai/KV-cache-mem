@@ -1,0 +1,58 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: kv-engine-worker
+  namespace: kv-engine
+  labels:
+    app: kv-engine-worker
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: kv-engine-worker
+  template:
+    metadata:
+      labels:
+        app: kv-engine-worker
+    spec:
+      serviceAccountName: kv-engine-worker
+      nodeSelector:
+        pool: workers
+      containers:
+        - name: worker
+          image: gcr.io/PROJECT_ID/kv-engine-worker:latest
+          env:
+            - name: GCS_BUCKET
+              valueFrom:
+                configMapKeyRef:
+                  name: kv-engine-config
+                  key: gcs_bucket
+            - name: REDIS_HOST
+              valueFrom:
+                configMapKeyRef:
+                  name: kv-engine-config
+                  key: redis_host
+            - name: PUBSUB_SUBSCRIPTION
+              value: "kv-engine-breadcrumb-created"
+            - name: VLLM_URL
+              value: "http://vllm-tier2:8000"
+            - name: GCP_PROJECT_ID
+              valueFrom:
+                configMapKeyRef:
+                  name: kv-engine-config
+                  key: project_id
+          resources:
+            requests:
+              cpu: "1"
+              memory: "2Gi"
+            limits:
+              cpu: "2"
+              memory: "4Gi"
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: kv-engine-worker
+  namespace: kv-engine
+  annotations:
+    iam.gke.io/gcp-service-account: kv-engine-worker@PROJECT_ID.iam.gserviceaccount.com

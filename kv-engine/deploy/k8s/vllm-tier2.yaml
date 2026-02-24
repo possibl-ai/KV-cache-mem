@@ -1,0 +1,111 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: vllm-tier2
+  namespace: kv-engine
+  labels:
+    app: vllm-tier2
+    model-tier: balanced
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: vllm-tier2
+  template:
+    metadata:
+      labels:
+        app: vllm-tier2
+        model-tier: balanced
+    spec:
+      nodeSelector:
+        pool: tier2-gpu
+      tolerations:
+        - key: "nvidia.com/gpu"
+          operator: "Exists"
+          effect: "NoSchedule"
+      containers:
+        - name: vllm
+          image: vllm/vllm-openai:latest
+          args:
+            - "--model"
+            - "Qwen/Qwen3-8B-AWQ"
+            - "--quantization"
+            - "awq_marlin"
+            - "--enable-prefix-caching"
+            - "--max-model-len"
+            - "16384"
+            - "--gpu-memory-utilization"
+            - "0.92"
+            - "--port"
+            - "8000"
+            - "--trust-remote-code"
+            - "--kv-transfer-config"
+            - '{"kv_connector":"LMCacheConnectorV1","kv_role":"kv_both"}'
+          ports:
+            - containerPort: 8000
+              name: http
+          env:
+            - name: HUGGING_FACE_HUB_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: hf-token
+                  key: token
+            - name: LMCACHE_USE_EXPERIMENTAL
+              value: "True"
+            - name: LMCACHE_CHUNK_SIZE
+              value: "256"
+            - name: LMCACHE_REMOTE_URL
+              valueFrom:
+                configMapKeyRef:
+                  name: kv-engine-config
+                  key: lmcache_redis_url
+          resources:
+            requests:
+              cpu: "4"
+              memory: "16Gi"
+              nvidia.com/gpu: "1"
+            limits:
+              cpu: "8"
+              memory: "24Gi"
+              nvidia.com/gpu: "1"
+          volumeMounts:
+            - name: model-cache
+              mountPath: /root/.cache/huggingface
+            - name: local-ssd
+              mountPath: /kv-cache
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 180
+            periodSeconds: 15
+            failureThreshold: 20
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 300
+            periodSeconds: 30
+            failureThreshold: 10
+      volumes:
+        - name: model-cache
+          emptyDir:
+            sizeLimit: 50Gi
+        - name: local-ssd
+          hostPath:
+            path: /mnt/disks/ssd0
+            type: DirectoryOrCreate
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: vllm-tier2
+  namespace: kv-engine
+spec:
+  selector:
+    app: vllm-tier2
+  ports:
+    - name: http
+      port: 8000
+      targetPort: 8000
+  type: ClusterIP

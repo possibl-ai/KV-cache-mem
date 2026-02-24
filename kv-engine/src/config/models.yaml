@@ -1,0 +1,38 @@
+# KV-Engine Model Tier Definitions
+# Phase 1 uses single model; config supports all three for future expansion.
+
+tiers:
+  fast:
+    model_id: "qwen3-30b-a3b"
+    hf_model_name: "Qwen/Qwen3-30B-A3B-AWQ"
+    quantization: "awq"
+    gpu_type: "nvidia-tesla-t4"
+    active_params_b: 3
+    max_model_len: 32768
+    vllm_url: "http://vllm-tier1:8000"
+    target_latency_ms: 200
+
+  balanced:
+    model_id: "qwen3-32b"
+    hf_model_name: "Qwen/Qwen3-32B-AWQ"
+    quantization: "awq"
+    gpu_type: "nvidia-l4"
+    active_params_b: 32
+    max_model_len: 32768
+    vllm_url: "http://vllm-tier2:8000"
+    target_latency_ms: 500
+
+  powerful:
+    model_id: "qwen3-235b-a22b"
+    hf_model_name: "Qwen/Qwen3-235B-A22B-AWQ"
+    quantization: "awq"
+    gpu_type: "nvidia-a100-80gb"
+    active_params_b: 22
+    max_model_len: 32768
+    vllm_url: "http://vllm-tier3:8000"
+    target_latency_ms: 2000
+
+# Phase 1: single model handles everything
+default_tier: "balanced"
+embedding_tier: "balanced"
+compression_tier: "balanced"

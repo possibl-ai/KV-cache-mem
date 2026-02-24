@@ -1,0 +1,138 @@
+[
+  {
+    "name": "1. Morning Briefing",
+    "score": 0.8,
+    "found": [
+      "standup",
+      "board deck",
+      "permission slip",
+      "raj"
+    ],
+    "missed": [
+      "diana"
+    ],
+    "elapsed_ms": 4984.5,
+    "memories": 19,
+    "positions": 801
+  },
+  {
+    "name": "2. Meeting Prep",
+    "score": 0.6,
+    "found": [
+      "headcount",
+      "churn",
+      "q1"
+    ],
+    "missed": [
+      "datamesh",
+      "raj"
+    ],
+    "elapsed_ms": 4977.7,
+    "memories": 19,
+    "positions": 831
+  },
+  {
+    "name": "3. Priority Reasoning",
+    "score": 0.3333333333333333,
+    "found": [
+      "permission slip"
+    ],
+    "missed": [
+      "standup",
+      "raj"
+    ],
+    "elapsed_ms": 1556.2,
+    "memories": 18,
+    "positions": 794
+  },
+  {
+    "name": "4. Proactive Surfacing",
+    "score": 1.0,
+    "found": [
+      "luca",
+      "dentist",
+      "james",
+      "birthday",
+      "march"
+    ],
+    "missed": [],
+    "elapsed_ms": 3801.5,
+    "memories": 16,
+    "positions": 680
+  },
+  {
+    "name": "5. Status Overview",
+    "score": 0.8,
+    "found": [
+      "board deck",
+      "datamesh",
+      "raj",
+      "permission"
+    ],
+    "missed": [
+      "headcount"
+    ],
+    "elapsed_ms": 7140.7,
+    "memories": 19,
+    "positions": 802
+  },
+  {
+    "name": "6. Multi-Turn (Turn 1)",
+    "score": 0.6,
+    "found": [
+      "consent",
+      "sdk",
+      "hotfix"
+    ],
+    "missed": [
+      "12%",
+      "3.2.1"
+    ],
+    "elapsed_ms": 2177.4,
+    "memories": 19,
+    "positions": 773
+  },
+  {
+    "name": "7. Draft Generation",
+    "score": 0.5,
+    "found": [
+      "churn",
+      "slide"
+    ],
+    "missed": [
+      "tonight",
+      "4.2"
+    ],
+    "elapsed_ms": 1612.4,
+    "memories": 20,
+    "positions": 867
+  },
+  {
+    "name": "8. Decision Support",
+    "score": 1.0,
+    "found": [
+      "10%",
+      "15%",
+      "lock-in",
+      "alternatives",
+      "3x"
+    ],
+    "missed": [],
+    "elapsed_ms": 5037.7,
+    "memories": 22,
+    "positions": 918
+  },
+  {
+    "name": "6b. Multi-Turn (Turn 2)",
+    "score": 0.75,
+    "found": [
+      "standup",
+      "approve",
+      "9"
+    ],
+    "missed": [
+      "raj"
+    ],
+    "elapsed_ms": 2055.2
+  }
+]

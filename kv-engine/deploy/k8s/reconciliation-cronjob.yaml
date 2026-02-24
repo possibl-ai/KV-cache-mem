@@ -1,0 +1,39 @@
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: kv-engine-reconciliation
+  namespace: kv-engine
+spec:
+  schedule: "0 */6 * * *"
+  concurrencyPolicy: Forbid
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          serviceAccountName: kv-engine-api
+          nodeSelector:
+            pool: workers
+          containers:
+            - name: reconciliation
+              image: gcr.io/modelhub-dev/kv-engine-api:latest
+              command: ["python3", "-m", "src.reconciliation.consistency"]
+              env:
+                - name: GCS_BUCKET
+                  valueFrom:
+                    configMapKeyRef:
+                      name: kv-engine-config
+                      key: gcs_bucket
+                - name: REDIS_HOST
+                  valueFrom:
+                    configMapKeyRef:
+                      name: kv-engine-config
+                      key: redis_host
+              resources:
+                requests:
+                  cpu: "500m"
+                  memory: "1Gi"
+                limits:
+                  cpu: "1"
+                  memory: "2Gi"
+          restartPolicy: OnFailure
+      backoffLimit: 3

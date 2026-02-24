@@ -1,0 +1,58 @@
+syntax = "proto3";
+
+package kv_engine.v1;
+
+option go_package = "github.com/possibl-ai/kv-engine/proto/kv_engine/v1";
+
+import "kv_engine/v1/memory.proto";
+
+message LODConfig {
+  float semantic_weight = 1;
+  float goal_weight = 2;
+  float task_weight = 3;
+  float conversation_weight = 4;
+  float causal_weight = 5;
+  float momentum_factor = 6;
+  int32 position_budget = 7;
+  float decay_factor = 8;
+  int32 max_positions_per_node = 9;
+}
+
+message ComputeLODRequest {
+  ScopeContext scope = 1;
+  string agent_id = 2;
+  repeated float query_embedding = 3;
+  repeated string goal_topic_ids = 4;
+  repeated string task_topic_ids = 5;
+  LODConfig lod_config = 6;
+  int32 position_budget = 7;
+}
+
+message ComputeLODResponse {
+  repeated float player_position = 1;
+  repeated LODNodeAllocation allocations = 2;
+  int32 total_positions = 3;
+}
+
+// Continuous position allocation. resolution_label is for trace UI only.
+message LODNodeAllocation {
+  string memory_id = 1;
+  string topic_label = 2;
+  int32 positions = 3;           // the primary control — continuous
+  string resolution_label = 4;  // "R3", "R2", "R1", "R0" — UI label only
+  float distance = 5;
+  int32 tokens = 6;
+  string scope = 7;
+}
+
+message LODTrace {
+  repeated float player_position_2d = 1;
+  int32 nodes_injected = 2;
+  int32 hot_buffer_turns = 3;
+  map<string, int32> resolution_distribution = 4;
+  float prefix_cache_hit_rate = 5;
+  repeated LODNodeAllocation allocations = 6;
+  int32 total_positions_used = 7;
+  int32 position_budget = 8;
+  float momentum_applied = 9;
+}

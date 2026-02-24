@@ -1,0 +1,92 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: vllm-tier1
+  namespace: kv-engine
+  labels:
+    app: vllm-tier1
+    model-tier: fast
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: vllm-tier1
+  template:
+    metadata:
+      labels:
+        app: vllm-tier1
+        model-tier: fast
+    spec:
+      nodeSelector:
+        pool: tier1-gpu
+      tolerations:
+        - key: "nvidia.com/gpu"
+          operator: "Exists"
+          effect: "NoSchedule"
+      containers:
+        - name: vllm
+          image: vllm/vllm-openai:latest
+          args:
+            - "--model"
+            - "Qwen/Qwen3-30B-A3B-AWQ"
+            - "--quantization"
+            - "awq"
+            - "--enable-prefix-caching"
+            - "--max-model-len"
+            - "32768"
+            - "--gpu-memory-utilization"
+            - "0.90"
+            - "--port"
+            - "8000"
+            - "--trust-remote-code"
+          ports:
+            - containerPort: 8000
+              name: http
+          env:
+            - name: HUGGING_FACE_HUB_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: hf-token
+                  key: token
+          resources:
+            requests:
+              cpu: "4"
+              memory: "12Gi"
+              nvidia.com/gpu: "1"
+            limits:
+              cpu: "8"
+              memory: "16Gi"
+              nvidia.com/gpu: "1"
+          volumeMounts:
+            - name: model-cache
+              mountPath: /root/.cache/huggingface
+            - name: local-ssd
+              mountPath: /kv-cache
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 90
+            periodSeconds: 15
+      volumes:
+        - name: model-cache
+          emptyDir:
+            sizeLimit: 30Gi
+        - name: local-ssd
+          hostPath:
+            path: /mnt/disks/ssd0
+            type: DirectoryOrCreate
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: vllm-tier1
+  namespace: kv-engine
+spec:
+  selector:
+    app: vllm-tier1
+  ports:
+    - name: http
+      port: 8000
+      targetPort: 8000
+  type: ClusterIP

@@ -1,0 +1,614 @@
+{
+  "config": {
+    "passages": 200,
+    "queries": 30,
+    "scope_id": "scale-8d0c1963"
+  },
+  "write_stats": {
+    "count": 200,
+    "errors": 0,
+    "avg_time_s": 0.5735390722751618
+  },
+  "query_results": [
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "How many outputs are expected for each input in a function problem?",
+      "expected": "a single output",
+      "response": "In a function problem, a single output (of a total function) is expected for every input.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 2.6097412109375,
+      "memories_searched": 100,
+      "positions_used": 1453,
+      "prompt_tokens": 1924,
+      "stage_timings": {
+        "vertex_embed": 139.3,
+        "faiss_search": 98.9,
+        "lod_allocate": 40.1,
+        "prefix_assemble": 69.6,
+        "vllm_generate": 2042.4,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "How many men were in Robert's army?",
+      "expected": "30,000",
+      "response": "Robert Guiscard's army consisted of 30,000 men.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 2.457669973373413,
+      "memories_searched": 100,
+      "positions_used": 1224,
+      "prompt_tokens": 1881,
+      "stage_timings": {
+        "vertex_embed": 81.0,
+        "faiss_search": 84.1,
+        "lod_allocate": 34.9,
+        "prefix_assemble": 57.6,
+        "vllm_generate": 1982.1,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Southern_California",
+      "question": "What is the low end of the temperature range in summer?",
+      "expected": "60's",
+      "response": "The low end of the temperature range in summer is 60's.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 1.4032020568847656,
+      "memories_searched": 100,
+      "positions_used": 244,
+      "prompt_tokens": 456,
+      "stage_timings": {
+        "vertex_embed": 84.8,
+        "faiss_search": 88.0,
+        "lod_allocate": 33.6,
+        "prefix_assemble": 12.0,
+        "vllm_generate": 949.9,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Southern_California",
+      "question": "Which city does the Hollywood district belong to?",
+      "expected": "Los Angeles",
+      "response": "The Hollywood district belongs to Los Angeles.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 2.6358819007873535,
+      "memories_searched": 100,
+      "positions_used": 1663,
+      "prompt_tokens": 2458,
+      "stage_timings": {
+        "vertex_embed": 81.0,
+        "faiss_search": 88.1,
+        "lod_allocate": 34.6,
+        "prefix_assemble": 103.6,
+        "vllm_generate": 2065.7,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "Who is responsible for axiomatic complexity theory?",
+      "expected": "Manuel Blum",
+      "response": "Manuel Blum is responsible for axiomatic complexity theory. He developed an axiomatic complexity theory based on his axioms and proved an important result, the so-called speed",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 5.3670289516448975,
+      "memories_searched": 100,
+      "positions_used": 3622,
+      "prompt_tokens": 4769,
+      "stage_timings": {
+        "vertex_embed": 81.7,
+        "faiss_search": 90.7,
+        "lod_allocate": 38.2,
+        "prefix_assemble": 173.8,
+        "vllm_generate": 4767.8,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "Time and space are both examples of what type of resource?",
+      "expected": "complexity resources",
+      "response": "Time and space are both examples of computational resources.",
+      "exact_match": false,
+      "word_overlap": 0.5,
+      "time_s": 3.3712687492370605,
+      "memories_searched": 100,
+      "positions_used": 2553,
+      "prompt_tokens": 3379,
+      "stage_timings": {
+        "vertex_embed": 199.3,
+        "faiss_search": 85.0,
+        "lod_allocate": 39.8,
+        "prefix_assemble": 118.2,
+        "vllm_generate": 2709.8,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "In a computational problem, what can be described as a string over an alphabet?",
+      "expected": "problem instance",
+      "response": "In a computational problem, a problem instance can be described as a string over an alphabet. Usually, the alphabet is taken to be the binary alphabet (i.e., the set {",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 5.479867696762085,
+      "memories_searched": 100,
+      "positions_used": 3831,
+      "prompt_tokens": 5029,
+      "stage_timings": {
+        "vertex_embed": 134.4,
+        "faiss_search": 83.3,
+        "lod_allocate": 37.0,
+        "prefix_assemble": 185.5,
+        "vllm_generate": 4819.7,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Huguenot",
+      "question": "What industry was centered in Bedfordshire?",
+      "expected": "lace",
+      "response": "The lace industry was centered in Bedfordshire.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 1.3234508037567139,
+      "memories_searched": 100,
+      "positions_used": 346,
+      "prompt_tokens": 553,
+      "stage_timings": {
+        "vertex_embed": 167.5,
+        "faiss_search": 85.8,
+        "lod_allocate": 34.8,
+        "prefix_assemble": 16.4,
+        "vllm_generate": 809.1,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What branch of theoretical computer science deals with broadly classifying computational problems by difficulty and class of relationship?",
+      "expected": "Computational complexity theory",
+      "response": "The branch of theoretical computer science that deals with broadly classifying computational problems by difficulty and class of relationship is computational complexity theory.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 5.486992120742798,
+      "memories_searched": 100,
+      "positions_used": 4213,
+      "prompt_tokens": 5525,
+      "stage_timings": {
+        "vertex_embed": 89.5,
+        "faiss_search": 86.2,
+        "lod_allocate": 34.6,
+        "prefix_assemble": 184.2,
+        "vllm_generate": 4876.1,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Victoria_(Australia)",
+      "question": "What is the term for the original Aboriginal people of Victoria?",
+      "expected": "Koori",
+      "response": "The original Aboriginal people of Victoria are collectively known as the Koori.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 3.7516908645629883,
+      "memories_searched": 100,
+      "positions_used": 2406,
+      "prompt_tokens": 3640,
+      "stage_timings": {
+        "vertex_embed": 148.2,
+        "faiss_search": 94.2,
+        "lod_allocate": 51.3,
+        "prefix_assemble": 99.6,
+        "vllm_generate": 3147.0,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "Who did Emma Marry?",
+      "expected": "King Ethelred II",
+      "response": "Emma married King Ethelred II of England.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 1.122967004776001,
+      "memories_searched": 100,
+      "positions_used": 91,
+      "prompt_tokens": 184,
+      "stage_timings": {
+        "vertex_embed": 127.7,
+        "faiss_search": 86.3,
+        "lod_allocate": 35.5,
+        "prefix_assemble": 4.4,
+        "vllm_generate": 600.1,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "What was the naval base called?",
+      "expected": "Dyrrachium",
+      "response": "The naval base was called Dyrrachium.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 1.3198678493499756,
+      "memories_searched": 100,
+      "positions_used": 261,
+      "prompt_tokens": 437,
+      "stage_timings": {
+        "vertex_embed": 121.9,
+        "faiss_search": 87.4,
+        "lod_allocate": 34.3,
+        "prefix_assemble": 16.2,
+        "vllm_generate": 768.1,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What two fields of theoretical computer science closely mirror computational complexity theory?",
+      "expected": "analysis of algorithms and computability theory",
+      "response": "The two fields of theoretical computer science that closely mirror computational complexity theory are **analysis of algorithms** and **computability theory**.",
+      "exact_match": false,
+      "word_overlap": 1.0,
+      "time_s": 5.231662750244141,
+      "memories_searched": 100,
+      "positions_used": 3844,
+      "prompt_tokens": 5055,
+      "stage_timings": {
+        "vertex_embed": 132.8,
+        "faiss_search": 83.6,
+        "lod_allocate": 34.2,
+        "prefix_assemble": 177.6,
+        "vllm_generate": 4554.0,
+        "audit_log": 0.5
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "Who provided a definition of linear bounded automata in 1960?",
+      "expected": "John Myhill",
+      "response": "John Myhill provided a definition of linear bounded automata in 1960.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 3.2032809257507324,
+      "memories_searched": 100,
+      "positions_used": 2024,
+      "prompt_tokens": 2740,
+      "stage_timings": {
+        "vertex_embed": 165.8,
+        "faiss_search": 90.2,
+        "lod_allocate": 36.0,
+        "prefix_assemble": 99.6,
+        "vllm_generate": 2597.3,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Southern_California",
+      "question": "How many metropolitan areas does Southern California's population encompass?",
+      "expected": "seven",
+      "response": "Southern California's population encompasses seven metropolitan areas, or MSAs: the Los Angeles metropolitan area, consisting of Los Angeles and Orange counties; the Inland Empire, consisting of River",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 4.952816009521484,
+      "memories_searched": 100,
+      "positions_used": 2571,
+      "prompt_tokens": 3731,
+      "stage_timings": {
+        "vertex_embed": 78.1,
+        "faiss_search": 84.2,
+        "lod_allocate": 34.2,
+        "prefix_assemble": 131.2,
+        "vllm_generate": 3923.8,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Huguenot",
+      "question": "What event was the worst example of Huguenot persecution?",
+      "expected": "St. Bartholomew's Day massacre",
+      "response": "The worst example of Huguenot persecution was the St. Bartholomew's Day massacre, during which 5,000 to 30,00",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 4.6092329025268555,
+      "memories_searched": 100,
+      "positions_used": 2608,
+      "prompt_tokens": 3949,
+      "stage_timings": {
+        "vertex_embed": 80.1,
+        "faiss_search": 83.3,
+        "lod_allocate": 35.1,
+        "prefix_assemble": 98.5,
+        "vllm_generate": 4100.0,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "Who was Robert's son?",
+      "expected": "Bohemond",
+      "response": "The provided text does not mention who Robert's son was.",
+      "exact_match": false,
+      "word_overlap": 0.0,
+      "time_s": 1.3650269508361816,
+      "memories_searched": 100,
+      "positions_used": 442,
+      "prompt_tokens": 687,
+      "stage_timings": {
+        "vertex_embed": 83.8,
+        "faiss_search": 83.2,
+        "lod_allocate": 34.0,
+        "prefix_assemble": 18.2,
+        "vllm_generate": 888.4,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What is an expression that can be used to illustrate the suspected inequality of complexity classes?",
+      "expected": "P \u2286 NP \u2286 PP \u2286 PSPACE",
+      "response": "An expression that can be used to illustrate the suspected inequality of complexity classes is $ P \\subseteq NP \\subseteq PP \\subseteq PSPACE $, which shows a hierarchy of complexity classes",
+      "exact_match": false,
+      "word_overlap": 0.8,
+      "time_s": 5.837961912155151,
+      "memories_searched": 100,
+      "positions_used": 4199,
+      "prompt_tokens": 5509,
+      "stage_timings": {
+        "vertex_embed": 80.9,
+        "faiss_search": 84.7,
+        "lod_allocate": 34.2,
+        "prefix_assemble": 183.0,
+        "vllm_generate": 5209.4,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Victoria_(Australia)",
+      "question": "Where in Australia is Victoria located?",
+      "expected": "south-east",
+      "response": "Victoria is located in the south-east of Australia. It is bordered by Bass Strait and Tasmania to the south, New South Wales to the north, the Tasman Sea to the east",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 3.899967908859253,
+      "memories_searched": 100,
+      "positions_used": 2020,
+      "prompt_tokens": 3100,
+      "stage_timings": {
+        "vertex_embed": 163.5,
+        "faiss_search": 88.0,
+        "lod_allocate": 35.5,
+        "prefix_assemble": 77.2,
+        "vllm_generate": 3321.3,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "In 1962, who was responsible for the authorship of a paper published on real time-computations?",
+      "expected": "Hisao Yamada",
+      "response": "In 1962, Hisao Yamada was responsible for the authorship of a paper published on real-time computations.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 2.687283992767334,
+      "memories_searched": 100,
+      "positions_used": 1340,
+      "prompt_tokens": 1861,
+      "stage_timings": {
+        "vertex_embed": 85.0,
+        "faiss_search": 86.0,
+        "lod_allocate": 35.5,
+        "prefix_assemble": 61.6,
+        "vllm_generate": 2204.7,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Victoria_(Australia)",
+      "question": "How many seats does Victoria have in the Australian House of Representatives?",
+      "expected": "37",
+      "response": "Victoria has 37 seats in the Australian House of Representatives.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 3.3441860675811768,
+      "memories_searched": 100,
+      "positions_used": 2227,
+      "prompt_tokens": 3396,
+      "stage_timings": {
+        "vertex_embed": 126.7,
+        "faiss_search": 85.3,
+        "lod_allocate": 35.5,
+        "prefix_assemble": 86.2,
+        "vllm_generate": 2761.3,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Southern_California",
+      "question": "What type of landscapes other than geologic and natural ecosystem landscapes can be found in southern California?",
+      "expected": "topographic",
+      "response": "Southern California consists of a variety of landscapes, including Pacific Ocean islands, shorelines, beaches, and coastal plains, as well as the Transverse and Peninsular Ranges with",
+      "exact_match": false,
+      "word_overlap": 0.0,
+      "time_s": 4.36873984336853,
+      "memories_searched": 100,
+      "positions_used": 2458,
+      "prompt_tokens": 3571,
+      "stage_timings": {
+        "vertex_embed": 81.7,
+        "faiss_search": 84.5,
+        "lod_allocate": 35.3,
+        "prefix_assemble": 132.1,
+        "vllm_generate": 3821.0,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "What is the original meaning of the word Norman?",
+      "expected": "Viking",
+      "response": "The original meaning of the word \"Norman\" comes from the French words \"Normans/Normanz,\" which is the plural of \"Normant,\" and is itself borrowed from",
+      "exact_match": false,
+      "word_overlap": 0.0,
+      "time_s": 4.095323085784912,
+      "memories_searched": 100,
+      "positions_used": 2165,
+      "prompt_tokens": 3164,
+      "stage_timings": {
+        "vertex_embed": 133.5,
+        "faiss_search": 91.5,
+        "lod_allocate": 36.8,
+        "prefix_assemble": 112.0,
+        "vllm_generate": 3509.6,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What are two examples of measurements are bound within algorithms to establish complexity classes?",
+      "expected": "time or space",
+      "response": "Two examples of measurements bounded within algorithms to establish complexity classes are **time** and **space**. These measurements are used to classify computational problems based on the resources",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 5.6614227294921875,
+      "memories_searched": 100,
+      "positions_used": 4158,
+      "prompt_tokens": 5447,
+      "stage_timings": {
+        "vertex_embed": 83.4,
+        "faiss_search": 83.5,
+        "lod_allocate": 34.5,
+        "prefix_assemble": 187.0,
+        "vllm_generate": 5057.6,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Sky_(United_Kingdom)",
+      "question": "What company was formed by the merger of Sky Television and British Satellite Broadcasting?",
+      "expected": "BSkyB",
+      "response": "The company formed by the merger of Sky Television and British Satellite Broadcasting is BSkyB.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 3.5777039527893066,
+      "memories_searched": 100,
+      "positions_used": 2204,
+      "prompt_tokens": 3314,
+      "stage_timings": {
+        "vertex_embed": 157.5,
+        "faiss_search": 84.5,
+        "lod_allocate": 34.2,
+        "prefix_assemble": 80.1,
+        "vllm_generate": 3009.2,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "Difficulty in establishing a framework for complexity classes can be caused by what variable?",
+      "expected": "complicated definitions",
+      "response": "The difficulty in establishing a framework for complexity classes can be caused by the variable of the computational model used. As stated in the context, \"bounding the computation time above by some ",
+      "exact_match": false,
+      "word_overlap": 0.0,
+      "time_s": 5.790051221847534,
+      "memories_searched": 100,
+      "positions_used": 4215,
+      "prompt_tokens": 5535,
+      "stage_timings": {
+        "vertex_embed": 137.8,
+        "faiss_search": 83.8,
+        "lod_allocate": 34.3,
+        "prefix_assemble": 185.0,
+        "vllm_generate": 5134.9,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What paper is commonly considered the bellwether ushering in systematic studies computational complexity?",
+      "expected": "On the Computational Complexity of Algorithms",
+      "response": "The paper commonly considered the bellwether ushering in systematic studies of computational complexity is \"On the Computational Complexity of Algorithms\" by Juris Hartmanis and Richard Stearns",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 5.813198089599609,
+      "memories_searched": 100,
+      "positions_used": 4185,
+      "prompt_tokens": 5485,
+      "stage_timings": {
+        "vertex_embed": 165.6,
+        "faiss_search": 89.5,
+        "lod_allocate": 34.7,
+        "prefix_assemble": 190.9,
+        "vllm_generate": 5114.1,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Southern_California",
+      "question": "What is the name of the team from USC?",
+      "expected": "Trojans",
+      "response": "The team from USC is the USC Trojans.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 2.0024073123931885,
+      "memories_searched": 100,
+      "positions_used": 941,
+      "prompt_tokens": 1456,
+      "stage_timings": {
+        "vertex_embed": 147.1,
+        "faiss_search": 89.0,
+        "lod_allocate": 33.9,
+        "prefix_assemble": 56.1,
+        "vllm_generate": 1464.2,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What are two basic primary resources used to guage complexity?",
+      "expected": "time and storage",
+      "response": "The two basic primary resources used to gauge complexity are **time** and **space**. These resources are measured in terms of the amount of time (often expressed as the number of",
+      "exact_match": false,
+      "word_overlap": 0.67,
+      "time_s": 5.261765003204346,
+      "memories_searched": 100,
+      "positions_used": 3685,
+      "prompt_tokens": 4834,
+      "stage_timings": {
+        "vertex_embed": 84.5,
+        "faiss_search": 82.4,
+        "lod_allocate": 35.1,
+        "prefix_assemble": 174.6,
+        "vllm_generate": 4669.1,
+        "audit_log": 0.4
+      }
+    },
+    {
+      "topic": "Sky_(United_Kingdom)",
+      "question": "What platform was Sentanta Sports planning on launching on?",
+      "expected": "digital terrestrial",
+      "response": "Setanta Sports was planning on launching on the digital terrestrial platform.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 1.4226088523864746,
+      "memories_searched": 100,
+      "positions_used": 287,
+      "prompt_tokens": 482,
+      "stage_timings": {
+        "vertex_embed": 148.0,
+        "faiss_search": 85.6,
+        "lod_allocate": 34.5,
+        "prefix_assemble": 11.9,
+        "vllm_generate": 898.4,
+        "audit_log": 0.2
+      }
+    }
+  ]
+}

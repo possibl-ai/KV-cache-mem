@@ -1,0 +1,414 @@
+{
+  "config": {
+    "passages": 100,
+    "queries": 20,
+    "scope_id": "scale-da8da34d"
+  },
+  "write_stats": {
+    "count": 100,
+    "errors": 0,
+    "avg_time_s": 0.5882123136520385
+  },
+  "query_results": [
+    {
+      "topic": "Normans",
+      "question": "What was the name of Bohemond's nephew?",
+      "expected": "Tancred",
+      "response": "The name of Bohemond's nephew was Tancred.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 2.1740736961364746,
+      "memories_searched": 100,
+      "positions_used": 1067,
+      "prompt_tokens": 1691,
+      "stage_timings": {
+        "vertex_embed": 74.6,
+        "faiss_search": 113.7,
+        "lod_allocate": 41.4,
+        "prefix_assemble": 50.9,
+        "vllm_generate": 1681.3,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "What was the Norman religion?",
+      "expected": "Catholicism",
+      "response": "The Normans adopted Catholicism (Christianity) and replaced the Norse religion and Old Norse language with the Gallo-Romance language of the local people.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 4.824161052703857,
+      "memories_searched": 100,
+      "positions_used": 2916,
+      "prompt_tokens": 4295,
+      "stage_timings": {
+        "vertex_embed": 78.5,
+        "faiss_search": 93.7,
+        "lod_allocate": 49.5,
+        "prefix_assemble": 132.3,
+        "vllm_generate": 4256.9,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "Complexity theory classifies problems based on what primary attribute?",
+      "expected": "difficulty",
+      "response": "Complexity theory classifies problems based on their inherent difficulty, which is primarily measured by the amount of computational resources (such as time and space) required to solve them.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 5.953528642654419,
+      "memories_searched": 100,
+      "positions_used": 4236,
+      "prompt_tokens": 5565,
+      "stage_timings": {
+        "vertex_embed": 83.0,
+        "faiss_search": 91.6,
+        "lod_allocate": 37.5,
+        "prefix_assemble": 179.7,
+        "vllm_generate": 5316.9,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "It is generally assumed that a Turing machine can solve anything capable of also being solved using what?",
+      "expected": "an algorithm",
+      "response": "It is generally assumed that a Turing machine can solve anything capable of also being solved using any other model of computation.",
+      "exact_match": false,
+      "word_overlap": 0.5,
+      "time_s": 5.36155104637146,
+      "memories_searched": 100,
+      "positions_used": 3985,
+      "prompt_tokens": 5227,
+      "stage_timings": {
+        "vertex_embed": 183.8,
+        "faiss_search": 93.1,
+        "lod_allocate": 35.6,
+        "prefix_assemble": 181.5,
+        "vllm_generate": 4648.0,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "How many outputs are expected for each input in a function problem?",
+      "expected": "a single output",
+      "response": "In a function problem, a single output (of a total function) is expected for every input.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 2.7270667552948,
+      "memories_searched": 100,
+      "positions_used": 1453,
+      "prompt_tokens": 1924,
+      "stage_timings": {
+        "vertex_embed": 151.9,
+        "faiss_search": 85.0,
+        "lod_allocate": 35.4,
+        "prefix_assemble": 70.3,
+        "vllm_generate": 2122.2,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "How many customaries does Norman customary law have?",
+      "expected": "two",
+      "response": "Norman customary law has two customaries. These are the Tr\u00e8s ancien coutumier (Very ancient customary), authored between 1200 and 124",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 4.472409009933472,
+      "memories_searched": 100,
+      "positions_used": 2461,
+      "prompt_tokens": 3632,
+      "stage_timings": {
+        "vertex_embed": 83.4,
+        "faiss_search": 104.1,
+        "lod_allocate": 46.3,
+        "prefix_assemble": 141.9,
+        "vllm_generate": 3881.6,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "Who made Ralph earl?",
+      "expected": "Edward the Confessor",
+      "response": "Edward the Confessor made Ralph earl of Hereford.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 1.2310130596160889,
+      "memories_searched": 100,
+      "positions_used": 141,
+      "prompt_tokens": 258,
+      "stage_timings": {
+        "vertex_embed": 81.2,
+        "faiss_search": 142.4,
+        "lod_allocate": 52.9,
+        "prefix_assemble": 8.1,
+        "vllm_generate": 732.9,
+        "audit_log": 0.5
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "What culture did the Normans combine with in Ireland?",
+      "expected": "Irish",
+      "response": "The Normans combined with the Irish culture in Ireland. The text states that the Normans \"came to be subsumed into Irish culture to the point that it has been said",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 5.074092149734497,
+      "memories_searched": 100,
+      "positions_used": 3065,
+      "prompt_tokens": 4537,
+      "stage_timings": {
+        "vertex_embed": 77.4,
+        "faiss_search": 151.9,
+        "lod_allocate": 55.0,
+        "prefix_assemble": 165.6,
+        "vllm_generate": 4410.3,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What is an example of a problem to which effective algorithms have provided a solution in spite of the intractability associated with the breadth of sizes?",
+      "expected": "NP-complete knapsack problem",
+      "response": "An example of a problem to which effective algorithms have provided a solution in spite of the intractability associated with the breadth of sizes is the decision problem in Presburger arithmetic. It",
+      "exact_match": false,
+      "word_overlap": 0.33,
+      "time_s": 5.743016958236694,
+      "memories_searched": 100,
+      "positions_used": 3959,
+      "prompt_tokens": 5230,
+      "stage_timings": {
+        "vertex_embed": 79.9,
+        "faiss_search": 112.5,
+        "lod_allocate": 50.6,
+        "prefix_assemble": 215.5,
+        "vllm_generate": 5070.3,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "When did Herve serve as a Byzantine general?",
+      "expected": "1050s",
+      "response": "Herv\u00e9 served as a Byzantine general in the 1050s.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 1.917687177658081,
+      "memories_searched": 100,
+      "positions_used": 563,
+      "prompt_tokens": 943,
+      "stage_timings": {
+        "vertex_embed": 145.4,
+        "faiss_search": 98.1,
+        "lod_allocate": 68.6,
+        "prefix_assemble": 27.7,
+        "vllm_generate": 1365.4,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "Who was the Normans' main enemy in Italy, the Byzantine Empire and Armenia?",
+      "expected": "Seljuk Turks",
+      "response": "The Normans' main enemies in Italy, the Byzantine Empire, and Armenia were the Byzantines, the Seljuk Turks, and the Armenians, respectively. In",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 5.33162522315979,
+      "memories_searched": 100,
+      "positions_used": 3240,
+      "prompt_tokens": 4739,
+      "stage_timings": {
+        "vertex_embed": 125.4,
+        "faiss_search": 83.9,
+        "lod_allocate": 34.4,
+        "prefix_assemble": 138.2,
+        "vllm_generate": 4675.0,
+        "audit_log": 0.5
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "When was Scotland invaded by William?",
+      "expected": "1072",
+      "response": "William invaded Scotland in 1072.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 1.4722328186035156,
+      "memories_searched": 100,
+      "positions_used": 402,
+      "prompt_tokens": 590,
+      "stage_timings": {
+        "vertex_embed": 218.3,
+        "faiss_search": 113.8,
+        "lod_allocate": 46.6,
+        "prefix_assemble": 26.1,
+        "vllm_generate": 848.6,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What is the term for the set of all connected graphs related to this decision problem?",
+      "expected": "formal language",
+      "response": "The term for the set of all connected graphs related to this decision problem is the \"formal language\" associated with the decision problem.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 4.888091087341309,
+      "memories_searched": 100,
+      "positions_used": 3554,
+      "prompt_tokens": 4656,
+      "stage_timings": {
+        "vertex_embed": 128.4,
+        "faiss_search": 109.4,
+        "lod_allocate": 45.4,
+        "prefix_assemble": 181.2,
+        "vllm_generate": 4207.8,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What is one variable on which the running time may be contingent?",
+      "expected": "the instance",
+      "response": "The running time may be contingent on the size of the instance.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 3.910814046859741,
+      "memories_searched": 100,
+      "positions_used": 3072,
+      "prompt_tokens": 3989,
+      "stage_timings": {
+        "vertex_embed": 82.7,
+        "faiss_search": 112.8,
+        "lod_allocate": 53.7,
+        "prefix_assemble": 155.4,
+        "vllm_generate": 3290.6,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Southern_California",
+      "question": "Geographically speaking, where is California's north - south midway point in terms of latitude?",
+      "expected": "37\u00b0 9' 58.23\"",
+      "response": "Geographically, California's north-south midway point lies at exactly 37\u00b0 9' 58.23\" latitude.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 2.450669765472412,
+      "memories_searched": 100,
+      "positions_used": 757,
+      "prompt_tokens": 1161,
+      "stage_timings": {
+        "vertex_embed": 133.7,
+        "faiss_search": 99.4,
+        "lod_allocate": 54.4,
+        "prefix_assemble": 49.9,
+        "vllm_generate": 1897.0,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Normans",
+      "question": "What part of France were the Normans located?",
+      "expected": "north",
+      "response": "The Normans were located in the area that became the Duchy of Normandy, which was established in 911 as a fiefdom through the treaty of Saint-",
+      "exact_match": false,
+      "word_overlap": 0.0,
+      "time_s": 4.9877448081970215,
+      "memories_searched": 100,
+      "positions_used": 2953,
+      "prompt_tokens": 4373,
+      "stage_timings": {
+        "vertex_embed": 128.9,
+        "faiss_search": 93.4,
+        "lod_allocate": 37.1,
+        "prefix_assemble": 141.6,
+        "vllm_generate": 4372.1,
+        "audit_log": 0.3
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "By how many kilometers does the traveling salesman problem seek to classify a route between the 15 largest cities in Germany?",
+      "expected": "2000",
+      "response": "The traveling salesman problem seeks to classify a route between the 15 largest cities in Germany by a maximum of 2000 kilometres.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 2.1358399391174316,
+      "memories_searched": 100,
+      "positions_used": 468,
+      "prompt_tokens": 662,
+      "stage_timings": {
+        "vertex_embed": 145.0,
+        "faiss_search": 113.0,
+        "lod_allocate": 46.2,
+        "prefix_assemble": 29.9,
+        "vllm_generate": 1560.9,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What eponymous variation of arithmetic presents a decision problem not evidenced in P?",
+      "expected": "Presburger arithmetic",
+      "response": "The eponymous variation of arithmetic that presents a decision problem not evidenced in P is Presburger arithmetic. The decision problem in Presburger arithmetic has been shown not to be in P",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 5.874527931213379,
+      "memories_searched": 100,
+      "positions_used": 4173,
+      "prompt_tokens": 5510,
+      "stage_timings": {
+        "vertex_embed": 128.2,
+        "faiss_search": 88.4,
+        "lod_allocate": 34.1,
+        "prefix_assemble": 197.1,
+        "vllm_generate": 5208.9,
+        "audit_log": 0.6
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What encoding decision needs to be made in order to determine an exact definition of the formal language?",
+      "expected": "how graphs are encoded as binary strings",
+      "response": "To determine an exact definition of the formal language, a decision needs to be made on how graphs are encoded as binary strings.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 4.23747706413269,
+      "memories_searched": 100,
+      "positions_used": 2880,
+      "prompt_tokens": 3787,
+      "stage_timings": {
+        "vertex_embed": 151.8,
+        "faiss_search": 94.5,
+        "lod_allocate": 37.0,
+        "prefix_assemble": 146.0,
+        "vllm_generate": 3593.6,
+        "audit_log": 0.2
+      }
+    },
+    {
+      "topic": "Computational_complexity_theory",
+      "question": "What theorem was implicated by Manuel Blum's axioms?",
+      "expected": "speed-up theorem",
+      "response": "Manuel Blum's axioms were implicated in the speed-up theorem.",
+      "exact_match": true,
+      "word_overlap": 1.0,
+      "time_s": 4.8761210441589355,
+      "memories_searched": 100,
+      "positions_used": 3918,
+      "prompt_tokens": 5162,
+      "stage_timings": {
+        "vertex_embed": 84.3,
+        "faiss_search": 89.1,
+        "lod_allocate": 35.2,
+        "prefix_assemble": 184.4,
+        "vllm_generate": 4259.7,
+        "audit_log": 0.3
+      }
+    }
+  ]
+}
